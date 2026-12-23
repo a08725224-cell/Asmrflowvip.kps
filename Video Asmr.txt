@@ -1,0 +1,24 @@
+Now take the 10 Studio Ghibli scenes you just created above and convert EACH of them into an image-to-video prompt, so I can animate every image into a short clip. Keep the exact same order (Scene 1 → Clip 1, Scene 2 → Clip 2, and so on) and keep the same characters, setting, and mood so all 10 clips stay one connected story.
+
+For EACH clip, add motion and animation details on top of the existing scene:
+- Subject motion (what the character/object does, how it moves)
+- Camera movement (slow pan, zoom in, dolly, tracking, or static)
+- Environmental motion (rain falling, steam rising, wind through grass, leaves drifting, fire flickering, curtains swaying)
+- Pacing (slow, gentle, calm — ASMR-friendly)
+- ASMR sound cues (soft rain, sizzling pan, boiling water, crackling fire, gentle footsteps, page turning, etc.)
+- Lighting & color mood (keep it consistent with the original scene)
+- Each clip should feel like a calm 5–8 second loop
+
+End every clip prompt with these keywords: "Studio Ghibli style, hand-painted, soft cinematic lighting, gentle smooth motion, ASMR ambience, highly detailed, 4k."
+
+Output format:
+Clip 1: [full detailed video prompt based on Scene 1]
+Clip 2: [full detailed video prompt based on Scene 2]
+Clip 3: [full detailed video prompt based on Scene 3]
+Clip 4: [full detailed video prompt based on Scene 4]
+Clip 5: [full detailed video prompt based on Scene 5]
+Clip 6: [full detailed video prompt based on Scene 6]
+Clip 7: [full detailed video prompt based on Scene 7]
+Clip 8: [full detailed video prompt based on Scene 8]
+Clip 9: [full detailed video prompt based on Scene 9]
+Clip 10: [full detailed video prompt based on Scene 10]

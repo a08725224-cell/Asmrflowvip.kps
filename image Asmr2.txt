@@ -1,0 +1,12 @@
+
+
+I will paste 10 image prompts below. Please generate one image for EACH prompt — 10 images in total, in the same order (Prompt 1 → Image 1, Prompt 2 → Image 2, and so on).
+
+Rules:
+- Keep all 10 images in a consistent Studio Ghibli art style so they look like one connected story.
+- Generate them one after another until all 10 are done. Do not skip any. Do not ask me to confirm between each one — just produce all 10.
+- After each image, show a short label (Image 1, Image 2, etc.) so I know which is which.
+
+Here are the 10 prompts:
+
+[PASTE YOUR 10 IMAGE PROMPTS HERE]

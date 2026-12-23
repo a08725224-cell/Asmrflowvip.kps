@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">AsmrVip</string>
+
+    <!-- Navigation -->
+    <string name="nav_focus">Focus</string>
+    <string name="nav_breathe">Breathe</string>
+    <string name="nav_studio">Studio</string>
+
+    <!-- Focus Screen -->
+    <string name="focus_subtitle">Stay present, one quiet block at a time</string>
+    <string name="mode_focus">Focus</string>
+    <string name="mode_short_break">Short Break</string>
+    <string name="mode_long_break">Long Break</string>
+    <string name="focus_intent_placeholder">Set an intention for this block…</string>
+    <string name="focus_intent_dialog_title">Session Intention</string>
+    <string name="focus_intent_dialog_hint">e.g. Draft opening chapter</string>
+    <string name="action_start">Start</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
+    <string name="round_label">Round %1$d of %2$d</string>
+    <string name="ambient_strip_title">Ambient soundscape</string>
+    <string name="ambient_strip_playing">Playing live synth</string>
+    <string name="ambient_strip_muted">Tap to play calm ambience</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_running">In flow</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_complete">Complete</string>
+    <string name="banner_focus_desc">Sunlit eucalyptus leaves on warm linen paper</string>
+
+    <!-- Breathe Screen -->
+    <string name="breathe_title">Breathe</string>
+    <string name="breathe_subtitle">Follow the gentle pulse to steady your rhythm</string>
+    <string name="phase_ready">Ready</string>
+    <string name="phase_inhale">Inhale</string>
+    <string name="phase_hold">Hold</string>
+    <string name="phase_exhale">Exhale</string>
+    <string name="phase_rest">Rest</string>
+    <string name="breathe_rounds_progress">Cycle %1$d of %2$d</string>
+    <string name="breathe_target_label">Cycles</string>
+    <string name="breathe_complete_message">Session complete. Notice the stillness.</string>
+    <string name="preset_box_title">Box</string>
+    <string name="preset_box_pattern">4 · 4 · 4 · 4</string>
+    <string name="preset_box_desc">Balanced calm &amp; mental clarity</string>
+    <string name="preset_calm_title">4-7-8</string>
+    <string name="preset_calm_pattern">4 · 7 · 8</string>
+    <string name="preset_calm_desc">Deep relaxation before rest</string>
+    <string name="preset_resonance_title">Resonance</string>
+    <string name="preset_resonance_pattern">5 · 5</string>
+    <string name="preset_resonance_desc">Smooth heart-rate coherence</string>
+    <string name="preset_energize_title">Steady</string>
+    <string name="preset_energize_pattern">4 · 2 · 4 · 2</string>
+    <string name="preset_energize_desc">Alert focus without tension</string>
+
+    <!-- Studio Screen -->
+    <string name="studio_title">Studio</string>
+    <string name="studio_subtitle">Tune soundscapes, intervals, and feel</string>
+    <string name="banner_studio_desc">Misty alpine pine lake at soft dawn</string>
+    <string name="mixer_section_title">Soundscape Mixer</string>
+    <string name="sound_rain">Warm Rain</string>
+    <string name="sound_rain_desc">Filtered soft rainfall hiss</string>
+    <string name="sound_wind">Forest Wind</string>
+    <string name="sound_wind_desc">Slow swaying breeze swell</string>
+    <string name="sound_brown">Deep Hum</string>
+    <string name="sound_brown_desc">Velvety brown noise floor</string>
+    <string name="mixer_preview_play">Play ambience</string>
+    <string name="mixer_preview_stop">Stop ambience</string>
+    <string name="timer_prefs_title">Timer Rhythm</string>
+    <string name="pref_focus_minutes">Focus duration</string>
+    <string name="pref_short_break">Short break</string>
+    <string name="pref_long_break">Long break</string>
+    <string name="pref_rounds_before_long">Rounds before long break</string>
+    <string name="pref_minutes_format">%1$d min</string>
+    <string name="pref_rounds_format">%1$d</string>
+    <string name="pref_auto_start">Auto-start next phase</string>
+    <string name="pref_chime">Completion chime</string>
+    <string name="pref_haptics">Gentle haptics</string>
+    <string name="appearance_title">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Paper</string>
+    <string name="theme_dark">Forest</string>
+    <string name="session_summary_title">This Session</string>
+    <string name="session_summary_note">Live totals since opening the app</string>
+    <string name="metric_focus_min">Focus min</string>
+    <string name="metric_blocks_done">Blocks</string>
+    <string name="metric_breaths_done">Breaths</string>
+    <string name="session_reset_button">Reset totals</string>
+    <string name="session_empty_hint">Complete a focus block or breath cycle to see your rhythm build here.</string>
+    <string name="test_chime_button">Chime</string>
+
+    <!-- Accessibility -->
+    <string name="cd_decrease">Decrease</string>
+    <string name="cd_increase">Increase</string>
+    <string name="cd_toggle_audio">Toggle ambient sound</string>
+    <string name="cd_clear_intention">Clear intention</string>
+    <string name="cd_edit_intention">Edit session intention</string>
+    <string name="cd_play_pause_timer">Play or pause focus timer</string>
+    <string name="cd_reset_timer">Reset focus timer</string>
+    <string name="cd_skip_phase">Skip to next phase</string>
+    <string name="cd_play_pause_breathe">Start or pause breathing exercise</string>
+    <string name="cd_reset_breathe">Reset breathing exercise</string>
+</resources>

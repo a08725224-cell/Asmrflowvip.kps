@@ -1,0 +1,6 @@
+{
+  "name": "AsmrVip",
+  "description": "Burmese AI ASMR anime scene prompt generator and image-to-video maker with camera motion and layered ASMR audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
